@@ -308,6 +308,8 @@ Ces points restent dans **G.2** jusqu’à une décision humaine distincte (08.7
 
 ---
 
+> **Mise à jour 2026-12-22 :** une recommandation 08.7 (option A, à prouver) est proposée dans `TERRAIN_08_7_RECOMMANDATION.md`. Elle n'est pas validée et ne modifie aucun statut.
+
 ## H. Prochaine étape
 
 **Autorisée uniquement par ordre explicite de l’utilisateur.** Ce fichier ne la lance pas.
